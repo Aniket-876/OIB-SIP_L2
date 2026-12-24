@@ -2,6 +2,10 @@
 
 A clean, responsive temperature converter web application built using **HTML5**, **CSS3**, and **JavaScript** as part of the **OIB-SIP (Oasis Infobyte)** Web Development course/internship.
 
+## Live Demo
+Check out the live site deployed on GitHub Pages:  
+[https://aniket-876.github.io/OIB-SIP_L2/](https://aniket-876.github.io/OIB-SIP_L2/)
+
 ## Features
 - **Instant Conversion:** Easily convert temperatures between units (such as Celsius, Fahrenheit, and Kelvin).
 - **Interactive UI:** Real-time calculation and user-friendly input controls powered by vanilla JavaScript.
