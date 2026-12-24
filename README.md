@@ -4,7 +4,7 @@ A clean, responsive temperature converter web application built using **HTML5**,
 
 ## Live Demo
 Check out the live site deployed on GitHub Pages:  
-[https://aniket-876.github.io/OIB-SIP_L2/](https://Aniket-876.github.io/OIB-SIP_L2/)
+*(Replace with your live link: `https://aniket-876.github.io/OIB-SIP_L2/`)*
 
 ## Features
 - **Instant Conversion:** Easily convert temperatures between units (such as Celsius, Fahrenheit, and Kelvin).
